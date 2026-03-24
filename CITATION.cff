@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "Bulk RNA-seq Deconvolution for Cell-Type Proportion Estimation"
+authors:
+  - family-names: "Behura"
+    given-names: "Susanta K."
+  - family-names: "Islam"
+    given-names: "M."
+repository-code: "https://github.com/your-username/bulk-rnaseq-deconvolution"
+license: "MIT"
+abstract: >-
+  An R-based workflow for estimating cell-type proportions in bulk RNA-seq
+  tissue samples using deconvolution guided by marker genes derived from
+  single-cell RNA-seq data.
+keywords:
+  - bulk RNA-seq
+  - deconvolution
+  - single-cell RNA-seq
+  - cell-type proportion
+  - transcriptomics
