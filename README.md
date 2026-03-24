@@ -1,3 +1,4 @@
+DOI: 10.5281/zenodo.19198881
 # Bulk RNA-seq Deconvolution for Cell-Type Proportion Estimation
 
 This repository contains an R-based workflow for estimating cell-type proportions in bulk RNA-seq tissue samples by deconvolving bulk expression data using marker genes derived from single-cell RNA-seq.
